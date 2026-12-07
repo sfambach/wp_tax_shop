@@ -1,0 +1,30 @@
+{
+    "name": "sfambach/wp-tax-shop",
+    "description": "Taxmod Shop — public shop window on top of the Taxonomy Modeller and Taxmod Sales.",
+    "type": "wordpress-plugin",
+    "license": "PolyForm-Noncommercial-1.0.0",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "TaxmodShop\\Core\\": "src/Core/",
+            "TaxmodShop\\WordPress\\": "src/WordPress/"
+        }
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "TaxmodShop\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
