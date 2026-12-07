@@ -1,0 +1,44 @@
+/* Taxmod Shop — all looks of the shop window in one place (S5). Colours follow the theme where it sets them. */
+.taxmod-shop { --taxmod-shop-accent: #1d6fa5; --taxmod-shop-line: #d7dbe0; --taxmod-shop-soft: #f5f7f9; max-width: 1100px; margin: 0 auto; padding: 1rem; }
+.taxmod-shop h1 { margin: 0; }
+.taxmod-shop-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: .5rem 0 1rem; }
+.taxmod-shop-lead { max-width: 60em; }
+.taxmod-shop-crumbs { font-size: .9em; opacity: .8; }
+.taxmod-shop-search { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 1.5rem; }
+.taxmod-shop-search input[type="search"] { min-width: 16em; flex: 1; }
+.taxmod-shop-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.taxmod-shop-card a { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--taxmod-shop-line); border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; background: #fff; }
+.taxmod-shop-card a:hover, .taxmod-shop-card a:focus { border-color: var(--taxmod-shop-accent); }
+.taxmod-shop-card img, .taxmod-shop-noimage { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: var(--taxmod-shop-soft); }
+.taxmod-shop-card-title { padding: .6rem .75rem 0; font-weight: 600; }
+.taxmod-shop-card-price { padding: .25rem .75rem .75rem; margin-top: auto; }
+.taxmod-shop-product { display: grid; gap: 1.5rem; }
+@media (min-width: 800px) { .taxmod-shop-product { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); } }
+.taxmod-shop-figure { margin: 0; }
+.taxmod-shop-figure img { width: 100%; height: auto; border-radius: 8px; }
+.taxmod-shop-variant { border: 1px solid var(--taxmod-shop-line); border-radius: 8px; padding: 1rem; margin: 0 0 1rem; }
+.taxmod-shop-variant.is-out { opacity: .75; }
+.taxmod-shop-variant h2 { margin: 0 0 .5rem; font-size: 1.2em; }
+.taxmod-shop-price { font-size: 1.3em; font-weight: 600; margin: 0 0 .5rem; }
+.taxmod-shop-postage { font-size: .75em; font-weight: normal; opacity: .8; }
+.taxmod-shop-costs { margin: .5rem 0; }
+.taxmod-shop-costs table, .taxmod-shop-facts table { border-collapse: collapse; width: 100%; }
+.taxmod-shop-costs caption, .taxmod-shop-facts caption { text-align: left; font-size: .85em; opacity: .7; padding: .25rem 0; }
+.taxmod-shop-costs th, .taxmod-shop-costs td, .taxmod-shop-facts th, .taxmod-shop-facts td { border-top: 1px solid var(--taxmod-shop-line); padding: .3rem .5rem; text-align: left; font-weight: normal; }
+.taxmod-shop-costs td { text-align: right; white-space: nowrap; }
+.taxmod-shop-maker-note { background: var(--taxmod-shop-soft); border-left: 4px solid var(--taxmod-shop-accent); padding: .6rem .8rem; margin: .75rem 0; font-size: .95em; }
+.taxmod-shop-buy { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.taxmod-shop-button, .taxmod-shop-list-open { display: inline-block; padding: .55rem 1.1rem; border-radius: 999px; background: var(--taxmod-shop-accent); color: #fff; text-decoration: none; font-weight: 600; }
+.taxmod-shop-button:hover, .taxmod-shop-button:focus, .taxmod-shop-list-open:hover, .taxmod-shop-list-open:focus { color: #fff; filter: brightness(1.1); }
+.taxmod-shop-remember, .taxmod-shop-forget, .taxmod-shop-search button { padding: .5rem 1rem; border-radius: 999px; border: 1px solid var(--taxmod-shop-accent); background: #fff; color: var(--taxmod-shop-accent); cursor: pointer; }
+.taxmod-shop-remember.is-remembered { background: var(--taxmod-shop-soft); }
+.taxmod-shop-out { font-weight: 600; }
+.taxmod-shop-cart { padding: .4rem .9rem; border-radius: 999px; border: 1px solid var(--taxmod-shop-accent); text-decoration: none; white-space: nowrap; }
+.taxmod-shop-cart[hidden] { display: none; }
+.taxmod-shop-admin { display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: .4rem .75rem; margin: .5rem 0; border: 1px dashed var(--taxmod-shop-line); border-radius: 6px; font-size: .85em; }
+.taxmod-shop-facts, .taxmod-shop-makers, .taxmod-shop-support { margin: 1.5rem 0; }
+.taxmod-shop-support { background: var(--taxmod-shop-soft); padding: .75rem 1rem; border-radius: 8px; }
+.taxmod-shop-donate-link { margin-right: .75rem; }
+.taxmod-shop-list { padding-left: 1.25rem; }
+.taxmod-shop-list li { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; padding: .4rem 0; border-bottom: 1px solid var(--taxmod-shop-line); }
+.taxmod-shop-list-name { flex: 1 1 16em; }
