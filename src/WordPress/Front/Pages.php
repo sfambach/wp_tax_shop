@@ -205,8 +205,8 @@ final class Pages
 
         foreach ($makers as $maker) {
             $where = array_filter([
-                $maker->website !== '' ? '<a href="' . esc_url($maker->website) . '" rel="noopener">' . esc_html__('Website', 'taxmod-shop') . '</a>' : '',
-                $maker->github !== '' ? '<a href="' . esc_url($maker->github) . '" rel="noopener">GitHub</a>' : '',
+                $maker->website !== '' ? '<a href="' . esc_url($maker->website) . '" target="_blank" rel="noopener">' . esc_html__('Website', 'taxmod-shop') . '</a>' : '',
+                $maker->github !== '' ? '<a href="' . esc_url($maker->github) . '" target="_blank" rel="noopener">GitHub</a>' : '',
                 $maker->forum !== '' ? esc_html(sprintf(__('Forum: %s', 'taxmod-shop'), $maker->forum)) : '',
             ]);
             $html .= '<p>' . esc_html(sprintf(__('Original-Design von %s', 'taxmod-shop'), $maker->name)) . ($where !== [] ? ' · ' . implode(' · ', $where) : '') . '</p>';
